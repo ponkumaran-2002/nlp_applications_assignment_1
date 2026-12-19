@@ -1,0 +1,652 @@
+[
+  {
+    "id": "776:0",
+    "context": "The Master, played by Roger Delgado, makes his first appearance in Terror of the Autons (1971), where he allies with the Nestene Consciousness to help them invade Earth. The Third Doctor (Jon Pertwee) convinces the Master to stop this plan at the last minute, and the Master subsequently escapes, albeit with his TARDIS, a space-time ship, left non-functioning after the Doctor confiscates the ship's dematerialisation circuit. Having become a main character in the show's eighth season, the Master reappears in The Mind of Evil, where he regains his TARDIS' circuit from the Doctor after attempting to launch a nerve gas missile that would initiate World War III. After another incursion on Earth in The Claws of Axos, and failing to hold the galaxy to ransom using a doomsday weapon on the planet Uxarieus in the year 2472 in Colony in Space, in The Daemons the Master is finally captured on Earth by the organisation UNIT after Jo Grant (Katy Manning) prevents the alien Azal (Stephen Thorne) from gifting the Master his powers. In The Sea Devils (1972), the Master is shown to be imprisoned on an island prison off the coast of England. He convinces the governor of the prison, Colonel Trenchard (Clive Morton), to help him steal electronics from HMS Seaspite, the nearby naval base, which helps the Master contact the reptilian Sea Devils, the former rulers of Earth, so he can help them retake the planet from humanity. The Master convinces the Doctor to help him build machinery that would bring the Sea Devils out of their millions of years of hibernation, but the Doctor sabotages the device by overloading it, destroying the Sea Devil base and preventing war between humanity and reptiles. The Master subsequently escapes in a hovercraft. The Doctor reveals in this serial that the Master was once a \"very good friend\" of his. Delgado's last appearance as the Master is in Frontier in Space (1973), where he works alongside the Dalek and Ogron races to provoke a war between the Human and Draconian Empires. The scheme fails, and the Master escapes after he shoots at the Doctor. Delgado was slated to return in a serial called The Final Game, which would have been the season 11 finale. However, he died in a car crash in June 1973 and the story was never filmed.",
+    "question": "What is Encounters with the Third Doctor?",
+    "history": "",
+    "refs": [
+      "The Third Doctor (Jon Pertwee) convinces the Master to stop this plan at the last minute, and the Master subsequently escapes,",
+      "The Third Doctor (Jon Pertwee) convinces the Master to stop this plan at the last minute, and the Master subsequently escapes,",
+      "The Third Doctor (Jon Pertwee) convinces the Master to stop this plan at the last minute,"
+    ],
+    "candidates": [
+      {
+        "answer": "Unanswerable",
+        "confidence": 0.999882243367018,
+        "score": 0.0
+      },
+      {
+        "answer": "third doctor jon pertwee convinces master",
+        "confidence": 9.121667721563743e-06,
+        "score": -11.604740142822266
+      },
+      {
+        "answer": "convinces master",
+        "confidence": 7.213177296041928e-06,
+        "score": -11.839483261108398
+      },
+      {
+        "answer": "master",
+        "confidence": 5.348199809316092e-06,
+        "score": -12.138632774353027
+      },
+      {
+        "answer": "jon pertwee convinces master",
+        "confidence": 2.9449441992105985e-06,
+        "score": -12.735302925109863
+      },
+      {
+        "answer": "nestene consciousness to help them invade earth third doctor jon pertwee convinces master",
+        "confidence": 2.9172985393428437e-06,
+        "score": -12.744734764099121
+      },
+      {
+        "answer": "third doctor jon pertwee convinces master to stop this plan at last minute",
+        "confidence": 1.8384998891227683e-06,
+        "score": -13.206442832946777
+      },
+      {
+        "answer": "convinces master to stop this plan at last minute and master subsequently escapes albeit with his tardis",
+        "confidence": 1.7627301646147105e-06,
+        "score": -13.248528957366943
+      },
+      {
+        "answer": "terror of autons 1971 where he allies with nestene consciousness to help them invade earth",
+        "confidence": 1.7236857712304066e-06,
+        "score": -13.270927906036377
+      },
+      {
+        "answer": "help them invade earth third doctor jon pertwee convinces master",
+        "confidence": 1.6525154716939205e-06,
+        "score": -13.313094139099121
+      }
+    ],
+    "no_answer": true
+  },
+  {
+    "id": "776:1",
+    "context": "The Master, played by Roger Delgado, makes his first appearance in Terror of the Autons (1971), where he allies with the Nestene Consciousness to help them invade Earth. The Third Doctor (Jon Pertwee) convinces the Master to stop this plan at the last minute, and the Master subsequently escapes, albeit with his TARDIS, a space-time ship, left non-functioning after the Doctor confiscates the ship's dematerialisation circuit. Having become a main character in the show's eighth season, the Master reappears in The Mind of Evil, where he regains his TARDIS' circuit from the Doctor after attempting to launch a nerve gas missile that would initiate World War III. After another incursion on Earth in The Claws of Axos, and failing to hold the galaxy to ransom using a doomsday weapon on the planet Uxarieus in the year 2472 in Colony in Space, in The Daemons the Master is finally captured on Earth by the organisation UNIT after Jo Grant (Katy Manning) prevents the alien Azal (Stephen Thorne) from gifting the Master his powers. In The Sea Devils (1972), the Master is shown to be imprisoned on an island prison off the coast of England. He convinces the governor of the prison, Colonel Trenchard (Clive Morton), to help him steal electronics from HMS Seaspite, the nearby naval base, which helps the Master contact the reptilian Sea Devils, the former rulers of Earth, so he can help them retake the planet from humanity. The Master convinces the Doctor to help him build machinery that would bring the Sea Devils out of their millions of years of hibernation, but the Doctor sabotages the device by overloading it, destroying the Sea Devil base and preventing war between humanity and reptiles. The Master subsequently escapes in a hovercraft. The Doctor reveals in this serial that the Master was once a \"very good friend\" of his. Delgado's last appearance as the Master is in Frontier in Space (1973), where he works alongside the Dalek and Ogron races to provoke a war between the Human and Draconian Empires. The scheme fails, and the Master escapes after he shoots at the Doctor. Delgado was slated to return in a serial called The Final Game, which would have been the season 11 finale. However, he died in a car crash in June 1973 and the story was never filmed.",
+    "question": "Who encounters the Third Doctor?",
+    "history": "What is Encounters with the Third Doctor?",
+    "refs": [
+      "CANNOTANSWER",
+      "CANNOTANSWER"
+    ],
+    "candidates": [
+      {
+        "answer": "Unanswerable",
+        "confidence": 0.99826493798696,
+        "score": 0.0
+      },
+      {
+        "answer": "doctor",
+        "confidence": 0.0005963867024647677,
+        "score": -7.422884702682495
+      },
+      {
+        "answer": "master",
+        "confidence": 0.0002213427583176314,
+        "score": -8.414061546325684
+      },
+      {
+        "answer": "reptilian sea devils former rulers of earth so he can help them retake planet from humanity master convinces doctor",
+        "confidence": 9.119833205170748e-05,
+        "score": -9.300737380981445
+      },
+      {
+        "answer": "doctor to help him build machinery that would bring sea devils out of their millions of years of hibernation but doctor",
+        "confidence": 9.011280490146103e-05,
+        "score": -9.312711715698242
+      },
+      {
+        "answer": "master convinces doctor",
+        "confidence": 8.389630082808993e-05,
+        "score": -9.38419246673584
+      },
+      {
+        "answer": "jon pertwee convinces master",
+        "confidence": 6.931029543518261e-05,
+        "score": -9.575180530548096
+      },
+      {
+        "answer": "third doctor jon pertwee convinces master",
+        "confidence": 2.8804240824171474e-05,
+        "score": -10.453251361846924
+      },
+      {
+        "answer": "sea devils former rulers of earth so he can help them retake planet from humanity master convinces doctor",
+        "confidence": 2.8142626908903125e-05,
+        "score": -10.476488590240479
+      },
+      {
+        "answer": "1972 master",
+        "confidence": 2.1250332081608714e-05,
+        "score": -10.757401466369629
+      }
+    ],
+    "no_answer": true
+  },
+  {
+    "id": "776:2",
+    "context": "The Master, played by Roger Delgado, makes his first appearance in Terror of the Autons (1971), where he allies with the Nestene Consciousness to help them invade Earth. The Third Doctor (Jon Pertwee) convinces the Master to stop this plan at the last minute, and the Master subsequently escapes, albeit with his TARDIS, a space-time ship, left non-functioning after the Doctor confiscates the ship's dematerialisation circuit. Having become a main character in the show's eighth season, the Master reappears in The Mind of Evil, where he regains his TARDIS' circuit from the Doctor after attempting to launch a nerve gas missile that would initiate World War III. After another incursion on Earth in The Claws of Axos, and failing to hold the galaxy to ransom using a doomsday weapon on the planet Uxarieus in the year 2472 in Colony in Space, in The Daemons the Master is finally captured on Earth by the organisation UNIT after Jo Grant (Katy Manning) prevents the alien Azal (Stephen Thorne) from gifting the Master his powers. In The Sea Devils (1972), the Master is shown to be imprisoned on an island prison off the coast of England. He convinces the governor of the prison, Colonel Trenchard (Clive Morton), to help him steal electronics from HMS Seaspite, the nearby naval base, which helps the Master contact the reptilian Sea Devils, the former rulers of Earth, so he can help them retake the planet from humanity. The Master convinces the Doctor to help him build machinery that would bring the Sea Devils out of their millions of years of hibernation, but the Doctor sabotages the device by overloading it, destroying the Sea Devil base and preventing war between humanity and reptiles. The Master subsequently escapes in a hovercraft. The Doctor reveals in this serial that the Master was once a \"very good friend\" of his. Delgado's last appearance as the Master is in Frontier in Space (1973), where he works alongside the Dalek and Ogron races to provoke a war between the Human and Draconian Empires. The scheme fails, and the Master escapes after he shoots at the Doctor. Delgado was slated to return in a serial called The Final Game, which would have been the season 11 finale. However, he died in a car crash in June 1973 and the story was never filmed.",
+    "question": "Who is The Master?",
+    "history": "What is Encounters with the Third Doctor? Who encounters the Third Doctor?",
+    "refs": [
+      "The Master, played by Roger Delgado, makes his first appearance in Terror of the Autons (1971), where he allies with the Nestene Consciousness to help them invade Earth.",
+      "The Master, played by Roger Delgado, makes his first appearance in Terror of the Autons (1971),",
+      "The Master, played by Roger Delgado, makes his first appearance in Terror of the Autons (",
+      "The Master, played by Roger Delgado,"
+    ],
+    "candidates": [
+      {
+        "answer": "delgado",
+        "confidence": 0.46063808458654176,
+        "score": 0.455108642578125
+      },
+      {
+        "answer": "Unanswerable",
+        "confidence": 0.2922191475593027,
+        "score": 0.0
+      },
+      {
+        "answer": "jon pertwee",
+        "confidence": 0.0738293497366423,
+        "score": -1.3757476806640625
+      },
+      {
+        "answer": "friend of his delgado",
+        "confidence": 0.02058308899157741,
+        "score": -2.653034210205078
+      },
+      {
+        "answer": "doctor",
+        "confidence": 0.016904069101821607,
+        "score": -2.8499496579170227
+      },
+      {
+        "answer": "third doctor jon pertwee",
+        "confidence": 0.011751230851770699,
+        "score": -3.21354603767395
+      },
+      {
+        "answer": "doctor reveals in this serial that master was once very good friend of his delgado",
+        "confidence": 0.010957744959681286,
+        "score": -3.2834575176239014
+      },
+      {
+        "answer": "master was once very good friend of his delgado",
+        "confidence": 0.010816605485344891,
+        "score": -3.296421527862549
+      },
+      {
+        "answer": "very good friend of his delgado",
+        "confidence": 0.00977874986836168,
+        "score": -3.397292375564575
+      },
+      {
+        "answer": "jon pertwee convinces master",
+        "confidence": 0.006658304068727233,
+        "score": -3.7816392183303833
+      }
+    ],
+    "no_answer": false
+  },
+  {
+    "id": "776:3",
+    "context": "The Master, played by Roger Delgado, makes his first appearance in Terror of the Autons (1971), where he allies with the Nestene Consciousness to help them invade Earth. The Third Doctor (Jon Pertwee) convinces the Master to stop this plan at the last minute, and the Master subsequently escapes, albeit with his TARDIS, a space-time ship, left non-functioning after the Doctor confiscates the ship's dematerialisation circuit. Having become a main character in the show's eighth season, the Master reappears in The Mind of Evil, where he regains his TARDIS' circuit from the Doctor after attempting to launch a nerve gas missile that would initiate World War III. After another incursion on Earth in The Claws of Axos, and failing to hold the galaxy to ransom using a doomsday weapon on the planet Uxarieus in the year 2472 in Colony in Space, in The Daemons the Master is finally captured on Earth by the organisation UNIT after Jo Grant (Katy Manning) prevents the alien Azal (Stephen Thorne) from gifting the Master his powers. In The Sea Devils (1972), the Master is shown to be imprisoned on an island prison off the coast of England. He convinces the governor of the prison, Colonel Trenchard (Clive Morton), to help him steal electronics from HMS Seaspite, the nearby naval base, which helps the Master contact the reptilian Sea Devils, the former rulers of Earth, so he can help them retake the planet from humanity. The Master convinces the Doctor to help him build machinery that would bring the Sea Devils out of their millions of years of hibernation, but the Doctor sabotages the device by overloading it, destroying the Sea Devil base and preventing war between humanity and reptiles. The Master subsequently escapes in a hovercraft. The Doctor reveals in this serial that the Master was once a \"very good friend\" of his. Delgado's last appearance as the Master is in Frontier in Space (1973), where he works alongside the Dalek and Ogron races to provoke a war between the Human and Draconian Empires. The scheme fails, and the Master escapes after he shoots at the Doctor. Delgado was slated to return in a serial called The Final Game, which would have been the season 11 finale. However, he died in a car crash in June 1973 and the story was never filmed.",
+    "question": "Is there anything interesting about this article?",
+    "history": "What is Encounters with the Third Doctor? Who encounters the Third Doctor? Who is The Master?",
+    "refs": [
+      "Having become a main character in the show's eighth season, the Master reappears in The Mind of Evil, where he regains his TARDIS' circuit from the Doctor",
+      "Having become a main character in the show's eighth season, the Master reappears in The Mind of Evil,",
+      "In The Sea Devils (1972), the Master is shown to be imprisoned on an island prison off the coast of England.",
+      "In The Sea Devils (1972), the Master is shown to be imprisoned on an island prison off the coast of England."
+    ],
+    "candidates": [
+      {
+        "answer": "Unanswerable",
+        "confidence": 0.7748993706041316,
+        "score": 0.0
+      },
+      {
+        "answer": "delgado",
+        "confidence": 0.03457039732637574,
+        "score": -3.109735429286957
+      },
+      {
+        "answer": "doctor reveals in this serial that master was once very good friend of his delgado",
+        "confidence": 0.015701460776430556,
+        "score": -3.898979425430298
+      },
+      {
+        "answer": "doctor reveals in this serial that master was once very good friend of his",
+        "confidence": 0.011470437944300072,
+        "score": -4.212960064411163
+      },
+      {
+        "answer": "third doctor jon pertwee",
+        "confidence": 0.010594254603113832,
+        "score": -4.292421340942383
+      },
+      {
+        "answer": "third doctor",
+        "confidence": 0.008476438118212639,
+        "score": -4.515442848205566
+      },
+      {
+        "answer": "jon pertwee",
+        "confidence": 0.008221645454852572,
+        "score": -4.545962810516357
+      },
+      {
+        "answer": "third doctor jon pertwee convinces master",
+        "confidence": 0.007787030297600518,
+        "score": -4.600273609161377
+      },
+      {
+        "answer": "doctor reveals in this serial that master was once very good friend",
+        "confidence": 0.007357431852486225,
+        "score": -4.65702223777771
+      },
+      {
+        "answer": "very good friend of his delgado",
+        "confidence": 0.00614847913486948,
+        "score": -4.836528420448303
+      }
+    ],
+    "no_answer": true
+  },
+  {
+    "id": "776:4",
+    "context": "The Master, played by Roger Delgado, makes his first appearance in Terror of the Autons (1971), where he allies with the Nestene Consciousness to help them invade Earth. The Third Doctor (Jon Pertwee) convinces the Master to stop this plan at the last minute, and the Master subsequently escapes, albeit with his TARDIS, a space-time ship, left non-functioning after the Doctor confiscates the ship's dematerialisation circuit. Having become a main character in the show's eighth season, the Master reappears in The Mind of Evil, where he regains his TARDIS' circuit from the Doctor after attempting to launch a nerve gas missile that would initiate World War III. After another incursion on Earth in The Claws of Axos, and failing to hold the galaxy to ransom using a doomsday weapon on the planet Uxarieus in the year 2472 in Colony in Space, in The Daemons the Master is finally captured on Earth by the organisation UNIT after Jo Grant (Katy Manning) prevents the alien Azal (Stephen Thorne) from gifting the Master his powers. In The Sea Devils (1972), the Master is shown to be imprisoned on an island prison off the coast of England. He convinces the governor of the prison, Colonel Trenchard (Clive Morton), to help him steal electronics from HMS Seaspite, the nearby naval base, which helps the Master contact the reptilian Sea Devils, the former rulers of Earth, so he can help them retake the planet from humanity. The Master convinces the Doctor to help him build machinery that would bring the Sea Devils out of their millions of years of hibernation, but the Doctor sabotages the device by overloading it, destroying the Sea Devil base and preventing war between humanity and reptiles. The Master subsequently escapes in a hovercraft. The Doctor reveals in this serial that the Master was once a \"very good friend\" of his. Delgado's last appearance as the Master is in Frontier in Space (1973), where he works alongside the Dalek and Ogron races to provoke a war between the Human and Draconian Empires. The scheme fails, and the Master escapes after he shoots at the Doctor. Delgado was slated to return in a serial called The Final Game, which would have been the season 11 finale. However, he died in a car crash in June 1973 and the story was never filmed.",
+    "question": "Why is he imprisoned?",
+    "history": "Who encounters the Third Doctor? Who is The Master? Is there anything interesting about this article?",
+    "refs": [
+      "He convinces the governor of the prison, Colonel Trenchard (Clive Morton), to help him steal electronics from HMS Seaspite,",
+      "He convinces the governor of the prison, Colonel Trenchard (Clive Morton), to help him steal electronics from HMS Seaspite,",
+      "He convinces the governor of the prison, Colonel Trenchard (Clive Morton), to help him steal electronics from"
+    ],
+    "candidates": [
+      {
+        "answer": "jon pertwee",
+        "confidence": 0.9170297330025903,
+        "score": 4.841485261917114
+      },
+      {
+        "answer": "third doctor jon pertwee",
+        "confidence": 0.031000133646816235,
+        "score": 1.4543368816375732
+      },
+      {
+        "answer": "jon pertwee convinces master to stop this plan at last minute",
+        "confidence": 0.011156240982311893,
+        "score": 0.4323444366455078
+      },
+      {
+        "answer": "Unanswerable",
+        "confidence": 0.007240242020073769,
+        "score": 0.0
+      },
+      {
+        "answer": "jon pertwe",
+        "confidence": 0.006812196488083535,
+        "score": -0.06094002723693848
+      },
+      {
+        "answer": "jon pertwee convinces master",
+        "confidence": 0.005560628827087065,
+        "score": -0.2639434337615967
+      },
+      {
+        "answer": "jon pertwee convinces master to stop this plan",
+        "confidence": 0.0025563942323021415,
+        "score": -1.0410568714141846
+      },
+      {
+        "answer": "jon pertwee convinces master to stop this plan at last minute and master subsequently escapes",
+        "confidence": 0.0024998262395752235,
+        "score": -1.0634334087371826
+      },
+      {
+        "answer": "jon pertwee convinces master to stop this plan at last minute and master subsequently escapes albeit with his tardis",
+        "confidence": 0.0022447305434992832,
+        "score": -1.1710691452026367
+      },
+      {
+        "answer": "nestene consciousness to help them invade earth third doctor jon pertwee",
+        "confidence": 0.0008346704201441921,
+        "score": -2.1603729724884033
+      }
+    ],
+    "no_answer": false
+  },
+  {
+    "id": "776:5",
+    "context": "The Master, played by Roger Delgado, makes his first appearance in Terror of the Autons (1971), where he allies with the Nestene Consciousness to help them invade Earth. The Third Doctor (Jon Pertwee) convinces the Master to stop this plan at the last minute, and the Master subsequently escapes, albeit with his TARDIS, a space-time ship, left non-functioning after the Doctor confiscates the ship's dematerialisation circuit. Having become a main character in the show's eighth season, the Master reappears in The Mind of Evil, where he regains his TARDIS' circuit from the Doctor after attempting to launch a nerve gas missile that would initiate World War III. After another incursion on Earth in The Claws of Axos, and failing to hold the galaxy to ransom using a doomsday weapon on the planet Uxarieus in the year 2472 in Colony in Space, in The Daemons the Master is finally captured on Earth by the organisation UNIT after Jo Grant (Katy Manning) prevents the alien Azal (Stephen Thorne) from gifting the Master his powers. In The Sea Devils (1972), the Master is shown to be imprisoned on an island prison off the coast of England. He convinces the governor of the prison, Colonel Trenchard (Clive Morton), to help him steal electronics from HMS Seaspite, the nearby naval base, which helps the Master contact the reptilian Sea Devils, the former rulers of Earth, so he can help them retake the planet from humanity. The Master convinces the Doctor to help him build machinery that would bring the Sea Devils out of their millions of years of hibernation, but the Doctor sabotages the device by overloading it, destroying the Sea Devil base and preventing war between humanity and reptiles. The Master subsequently escapes in a hovercraft. The Doctor reveals in this serial that the Master was once a \"very good friend\" of his. Delgado's last appearance as the Master is in Frontier in Space (1973), where he works alongside the Dalek and Ogron races to provoke a war between the Human and Draconian Empires. The scheme fails, and the Master escapes after he shoots at the Doctor. Delgado was slated to return in a serial called The Final Game, which would have been the season 11 finale. However, he died in a car crash in June 1973 and the story was never filmed.",
+    "question": "Who does he steal electronics from?",
+    "history": "Who is The Master? Is there anything interesting about this article? Why is he imprisoned?",
+    "refs": [
+      "from HMS Seaspite, the nearby naval base,",
+      "HMS Seaspite, the nearby naval base,",
+      "steal electronics from HMS Seaspite, the nearby naval base,",
+      "which helps the Master contact the reptilian Sea Devils,"
+    ],
+    "candidates": [
+      {
+        "answer": "hms seaspite",
+        "confidence": 0.44989307403591244,
+        "score": 7.562727451324463
+      },
+      {
+        "answer": "colonel trenchard clive morton to help him steal electronics from hms seaspite",
+        "confidence": 0.19480937029455223,
+        "score": 6.725739002227783
+      },
+      {
+        "answer": "colonel trenchard",
+        "confidence": 0.1415736424096297,
+        "score": 6.4065375328063965
+      },
+      {
+        "answer": "hms seaspite nearby naval base",
+        "confidence": 0.0786880350867392,
+        "score": 5.81920862197876
+      },
+      {
+        "answer": "hms seaspite nearby naval base which helps master contact reptilian sea devils",
+        "confidence": 0.03419785301847182,
+        "score": 4.985880374908447
+      },
+      {
+        "answer": "colonel trenchard clive morton to help him steal electronics from hms seaspite nearby naval base",
+        "confidence": 0.03407291076399112,
+        "score": 4.98222017288208
+      },
+      {
+        "answer": "colonel trenchard clive morton",
+        "confidence": 0.023347012341931702,
+        "score": 4.604186534881592
+      },
+      {
+        "answer": "hms seaspite nearby naval base which helps master contact reptilian sea devils former rulers of earth",
+        "confidence": 0.008911944301571785,
+        "score": 3.6411099433898926
+      },
+      {
+        "answer": "governor of prison colonel trenchard clive morton to help him steal electronics from hms seaspite",
+        "confidence": 0.004941907247277411,
+        "score": 3.051468849182129
+      },
+      {
+        "answer": "governor of prison colonel trenchard",
+        "confidence": 0.003591427909190131,
+        "score": 2.732267379760742
+      }
+    ],
+    "no_answer": false
+  },
+  {
+    "id": "507:0",
+    "context": "In 1991, the band released their second album, Electric Barnyard. Although the album earned a gold certification from the RIAA and a second CMA award for Vocal Group of the Year, its singles received little airplay compared to the band's previous releases, with none of the four singles reaching the top 40 on the U.S. country charts. The album's first single was a cover of \"The Ballad of Davy Crockett,\" which was released on the 155th anniversary of Davy Crockett's death; the single shipped to radio with promotional coonskin caps. It spent eleven weeks on the charts and peaked at 49. \"With Body and Soul\" was the next single released, peaking at number 30 on the Canadian RPM country charts but reaching number 56 in the United States. The third and fourth singles were the original composition \"It's Chitlin' Time\" and a rendition of Waylon Jennings's \"Only Daddy That'll Walk the Line,\" at numbers 63 and 60 respectively. Norman Greenbaum's 1969 single \"Spirit in the Sky\" was covered on this album as well. This album was met with mixed reception from critics. Alanna Nash of Entertainment Weekly gave it an A rating, saying that it \"skillfully blends raw wit, the working-class energy of sweat-stained factory workers jamming between shifts, and musical styles as diverse as the corny Tennessee Ernie Ford and the creamy Eric Clapton.\" Allmusic critic Brian Mansfield, who gave it three-and-a-half stars, called the band a \"top-notch Southern rock band with a sense of humor,\" and said that the covers on Electric Barnyard were highlights, while the originals were \"adequate, offbeat filler.\" Randy Lewis of the Los Angeles Times called the band \"ZZ Top lite\" and said that most of the songs on the album had a \"party-hearty sound.\" Later in 1991, The Kentucky Headhunters performed with Roy Rogers on the song \"That's How the West Was Swung\" from his Tribute album, and covered Canned Heat's \"Let's Work Together\" for the soundtrack to the film Harley Davidson and the Marlboro Man. In addition, Martin played lead guitar for Canadian synthpop band Men Without Hats on its 1991 album Sideways and filled in for Southern rock band Lynyrd Skynyrd guitarist Ed King on that band's 1992 tour, as King was injured at the time. Ricky Lee and Doug departed in June 1992 due to creative differences. According to Richard, Ricky Lee's tenure as lead vocalist was \"a bad time\" for the band given his opposition to Richard's opinions, although Richard was still surprised to hear of the brothers' departure, and said, \"I tried everything I could to get them to stay.\" Ricky Lee, meanwhile, said that he \"was a country singer more than anything\" and wanted to eliminate most of the band's hard rock sounds. He and Doug then founded Brother Phelps, which had a more mainstream country sound than The Kentucky Headhunters did. Brother Phelps released two albums for Asylum Records and charted in the country top 40 with \"Let Go\" and \"Were You Really Livin' ,\" which peaked at number 6 and 28 respectively.",
+    "question": "What was the name of the second album",
+    "history": "",
+    "refs": [
+      "Electric Barnyard.",
+      "Electric Barnyard.",
+      "In 1991, the band released their second album, Electric Barnyard.",
+      "Electric Barnyard.",
+      "In 1991, the band released their second album, Electric Barnyard."
+    ],
+    "candidates": [
+      {
+        "answer": "electric barnyard",
+        "confidence": 0.9975379366647346,
+        "score": 14.04976749420166
+      },
+      {
+        "answer": "barnyard",
+        "confidence": 0.000865126305337791,
+        "score": 6.999597549438477
+      },
+      {
+        "answer": "1991 band released their second album electric barnyard",
+        "confidence": 0.00040208749988721157,
+        "score": 6.233391761779785
+      },
+      {
+        "answer": "electric",
+        "confidence": 0.0003232252202727768,
+        "score": 6.015071392059326
+      },
+      {
+        "answer": "in 1991 band released their second album electric barnyard",
+        "confidence": 0.0003074516055812484,
+        "score": 5.9650397300720215
+      },
+      {
+        "answer": "band released their second album electric barnyard",
+        "confidence": 0.00019831135014205685,
+        "score": 5.526560306549072
+      },
+      {
+        "answer": "yard",
+        "confidence": 8.126175366820451e-05,
+        "score": 4.634397506713867
+      },
+      {
+        "answer": "their second album electric barnyard",
+        "confidence": 7.760009535121078e-05,
+        "score": 4.588290691375732
+      },
+      {
+        "answer": "electric barn",
+        "confidence": 7.670059843204857e-05,
+        "score": 4.576631546020508
+      },
+      {
+        "answer": "electric barnyard although album earned gold certification from riaa and second cma award for vocal group of year",
+        "confidence": 4.920834804652718e-05,
+        "score": 4.132785320281982
+      }
+    ],
+    "no_answer": false
+  },
+  {
+    "id": "507:1",
+    "context": "In 1991, the band released their second album, Electric Barnyard. Although the album earned a gold certification from the RIAA and a second CMA award for Vocal Group of the Year, its singles received little airplay compared to the band's previous releases, with none of the four singles reaching the top 40 on the U.S. country charts. The album's first single was a cover of \"The Ballad of Davy Crockett,\" which was released on the 155th anniversary of Davy Crockett's death; the single shipped to radio with promotional coonskin caps. It spent eleven weeks on the charts and peaked at 49. \"With Body and Soul\" was the next single released, peaking at number 30 on the Canadian RPM country charts but reaching number 56 in the United States. The third and fourth singles were the original composition \"It's Chitlin' Time\" and a rendition of Waylon Jennings's \"Only Daddy That'll Walk the Line,\" at numbers 63 and 60 respectively. Norman Greenbaum's 1969 single \"Spirit in the Sky\" was covered on this album as well. This album was met with mixed reception from critics. Alanna Nash of Entertainment Weekly gave it an A rating, saying that it \"skillfully blends raw wit, the working-class energy of sweat-stained factory workers jamming between shifts, and musical styles as diverse as the corny Tennessee Ernie Ford and the creamy Eric Clapton.\" Allmusic critic Brian Mansfield, who gave it three-and-a-half stars, called the band a \"top-notch Southern rock band with a sense of humor,\" and said that the covers on Electric Barnyard were highlights, while the originals were \"adequate, offbeat filler.\" Randy Lewis of the Los Angeles Times called the band \"ZZ Top lite\" and said that most of the songs on the album had a \"party-hearty sound.\" Later in 1991, The Kentucky Headhunters performed with Roy Rogers on the song \"That's How the West Was Swung\" from his Tribute album, and covered Canned Heat's \"Let's Work Together\" for the soundtrack to the film Harley Davidson and the Marlboro Man. In addition, Martin played lead guitar for Canadian synthpop band Men Without Hats on its 1991 album Sideways and filled in for Southern rock band Lynyrd Skynyrd guitarist Ed King on that band's 1992 tour, as King was injured at the time. Ricky Lee and Doug departed in June 1992 due to creative differences. According to Richard, Ricky Lee's tenure as lead vocalist was \"a bad time\" for the band given his opposition to Richard's opinions, although Richard was still surprised to hear of the brothers' departure, and said, \"I tried everything I could to get them to stay.\" Ricky Lee, meanwhile, said that he \"was a country singer more than anything\" and wanted to eliminate most of the band's hard rock sounds. He and Doug then founded Brother Phelps, which had a more mainstream country sound than The Kentucky Headhunters did. Brother Phelps released two albums for Asylum Records and charted in the country top 40 with \"Let Go\" and \"Were You Really Livin' ,\" which peaked at number 6 and 28 respectively.",
+    "question": "What happen with the album",
+    "history": "What was the name of the second album",
+    "refs": [
+      "the album earned a gold certification from the RIAA and a second CMA award for Vocal Group of the Year,",
+      "the album earned a gold certification from the RIAA and a second CMA award for Vocal Group of the Year,",
+      "Although the album earned a gold certification from the RIAA and a second CMA award for Vocal Group of the Year, its singles received little airplay",
+      "the album earned a gold certification from the RIAA and a second CMA award for Vocal Group of the Year,",
+      "the album earned a gold certification from the RIAA and a second CMA award for Vocal Group of the Year, its"
+    ],
+    "candidates": [
+      {
+        "answer": "electric barnyard",
+        "confidence": 0.9496704976397176,
+        "score": 11.179462671279907
+      },
+      {
+        "answer": "electric barnyard although album earned gold certification from riaa and second cma award for vocal group of year",
+        "confidence": 0.03464883082815317,
+        "score": 7.868611574172974
+      },
+      {
+        "answer": "electric barnyard although album earned gold certification",
+        "confidence": 0.003686773228519855,
+        "score": 5.628099203109741
+      },
+      {
+        "answer": "electric barnyard although album earned gold certification from riaa and second cma award",
+        "confidence": 0.003079938460506666,
+        "score": 5.448257207870483
+      },
+      {
+        "answer": "in 1991 band released their second album electric barnyard",
+        "confidence": 0.00184050575983482,
+        "score": 4.933387994766235
+      },
+      {
+        "answer": "electric barnyard although album earned gold certification from riaa",
+        "confidence": 0.001551515333772524,
+        "score": 4.762579679489136
+      },
+      {
+        "answer": "1991 band released their second album electric barnyard",
+        "confidence": 0.0013118831311094011,
+        "score": 4.594811201095581
+      },
+      {
+        "answer": "band released their second album electric barnyard",
+        "confidence": 0.0010278163178149833,
+        "score": 4.350784063339233
+      },
+      {
+        "answer": "barnyard",
+        "confidence": 0.0007491698638545516,
+        "score": 4.034558057785034
+      },
+      {
+        "answer": "electric",
+        "confidence": 0.0003298702840445321,
+        "score": 3.21429181098938
+      }
+    ],
+    "no_answer": false
+  },
+  {
+    "id": "507:2",
+    "context": "In 1991, the band released their second album, Electric Barnyard. Although the album earned a gold certification from the RIAA and a second CMA award for Vocal Group of the Year, its singles received little airplay compared to the band's previous releases, with none of the four singles reaching the top 40 on the U.S. country charts. The album's first single was a cover of \"The Ballad of Davy Crockett,\" which was released on the 155th anniversary of Davy Crockett's death; the single shipped to radio with promotional coonskin caps. It spent eleven weeks on the charts and peaked at 49. \"With Body and Soul\" was the next single released, peaking at number 30 on the Canadian RPM country charts but reaching number 56 in the United States. The third and fourth singles were the original composition \"It's Chitlin' Time\" and a rendition of Waylon Jennings's \"Only Daddy That'll Walk the Line,\" at numbers 63 and 60 respectively. Norman Greenbaum's 1969 single \"Spirit in the Sky\" was covered on this album as well. This album was met with mixed reception from critics. Alanna Nash of Entertainment Weekly gave it an A rating, saying that it \"skillfully blends raw wit, the working-class energy of sweat-stained factory workers jamming between shifts, and musical styles as diverse as the corny Tennessee Ernie Ford and the creamy Eric Clapton.\" Allmusic critic Brian Mansfield, who gave it three-and-a-half stars, called the band a \"top-notch Southern rock band with a sense of humor,\" and said that the covers on Electric Barnyard were highlights, while the originals were \"adequate, offbeat filler.\" Randy Lewis of the Los Angeles Times called the band \"ZZ Top lite\" and said that most of the songs on the album had a \"party-hearty sound.\" Later in 1991, The Kentucky Headhunters performed with Roy Rogers on the song \"That's How the West Was Swung\" from his Tribute album, and covered Canned Heat's \"Let's Work Together\" for the soundtrack to the film Harley Davidson and the Marlboro Man. In addition, Martin played lead guitar for Canadian synthpop band Men Without Hats on its 1991 album Sideways and filled in for Southern rock band Lynyrd Skynyrd guitarist Ed King on that band's 1992 tour, as King was injured at the time. Ricky Lee and Doug departed in June 1992 due to creative differences. According to Richard, Ricky Lee's tenure as lead vocalist was \"a bad time\" for the band given his opposition to Richard's opinions, although Richard was still surprised to hear of the brothers' departure, and said, \"I tried everything I could to get them to stay.\" Ricky Lee, meanwhile, said that he \"was a country singer more than anything\" and wanted to eliminate most of the band's hard rock sounds. He and Doug then founded Brother Phelps, which had a more mainstream country sound than The Kentucky Headhunters did. Brother Phelps released two albums for Asylum Records and charted in the country top 40 with \"Let Go\" and \"Were You Really Livin' ,\" which peaked at number 6 and 28 respectively.",
+    "question": "Are there any other interesting aspects about this article?",
+    "history": "What was the name of the second album What happen with the album",
+    "refs": [
+      "its singles received little airplay compared to the band's previous releases, with none of the four singles reaching the top 40",
+      "The album's first single was a cover of \"The Ballad of Davy Crockett,\" which was released on the 155th anniversary of Davy Crockett's death;",
+      "with none of the four singles reaching the top 40 on the U.S. country charts.",
+      "Ricky Lee and Doug departed in June 1992 due to creative differences.",
+      "The album's first single was a cover of \"The Ballad of Davy Crockett,\" which was released on the 155th anniversary of Davy Crockett's death;"
+    ],
+    "candidates": [
+      {
+        "answer": "electric barnyard",
+        "confidence": 0.8710009508335534,
+        "score": 10.777375936508179
+      },
+      {
+        "answer": "electric barnyard although album earned gold certification from riaa and second cma award for vocal group of year",
+        "confidence": 0.09988108246482995,
+        "score": 8.611713171005249
+      },
+      {
+        "answer": "electric barnyard although album earned gold certification from riaa and second cma award",
+        "confidence": 0.0074852752024539134,
+        "score": 6.020670652389526
+      },
+      {
+        "answer": "electric barnyard although album earned gold certification",
+        "confidence": 0.005529337391432275,
+        "score": 5.717800855636597
+      },
+      {
+        "answer": "electric barnyard although album earned gold certification from riaa",
+        "confidence": 0.003797669317306204,
+        "score": 5.342120409011841
+      },
+      {
+        "answer": "gold certification from riaa and second cma award for vocal group of year",
+        "confidence": 0.0017277350696190232,
+        "score": 4.55454421043396
+      },
+      {
+        "answer": "earned gold certification from riaa and second cma award for vocal group of year",
+        "confidence": 0.0014133466162794307,
+        "score": 4.353693246841431
+      },
+      {
+        "answer": "album earned gold certification from riaa and second cma award for vocal group of year",
+        "confidence": 0.00114844943386775,
+        "score": 4.146145582199097
+      },
+      {
+        "answer": "although album earned gold certification from riaa and second cma award for vocal group of year",
+        "confidence": 0.0009492634142504404,
+        "score": 3.9556639194488525
+      },
+      {
+        "answer": "barnyard",
+        "confidence": 0.0007215082361800966,
+        "score": 3.681321382522583
+      }
+    ],
+    "no_answer": false
+  },
+  {
+    "id": "507:3",
+    "context": "In 1991, the band released their second album, Electric Barnyard. Although the album earned a gold certification from the RIAA and a second CMA award for Vocal Group of the Year, its singles received little airplay compared to the band's previous releases, with none of the four singles reaching the top 40 on the U.S. country charts. The album's first single was a cover of \"The Ballad of Davy Crockett,\" which was released on the 155th anniversary of Davy Crockett's death; the single shipped to radio with promotional coonskin caps. It spent eleven weeks on the charts and peaked at 49. \"With Body and Soul\" was the next single released, peaking at number 30 on the Canadian RPM country charts but reaching number 56 in the United States. The third and fourth singles were the original composition \"It's Chitlin' Time\" and a rendition of Waylon Jennings's \"Only Daddy That'll Walk the Line,\" at numbers 63 and 60 respectively. Norman Greenbaum's 1969 single \"Spirit in the Sky\" was covered on this album as well. This album was met with mixed reception from critics. Alanna Nash of Entertainment Weekly gave it an A rating, saying that it \"skillfully blends raw wit, the working-class energy of sweat-stained factory workers jamming between shifts, and musical styles as diverse as the corny Tennessee Ernie Ford and the creamy Eric Clapton.\" Allmusic critic Brian Mansfield, who gave it three-and-a-half stars, called the band a \"top-notch Southern rock band with a sense of humor,\" and said that the covers on Electric Barnyard were highlights, while the originals were \"adequate, offbeat filler.\" Randy Lewis of the Los Angeles Times called the band \"ZZ Top lite\" and said that most of the songs on the album had a \"party-hearty sound.\" Later in 1991, The Kentucky Headhunters performed with Roy Rogers on the song \"That's How the West Was Swung\" from his Tribute album, and covered Canned Heat's \"Let's Work Together\" for the soundtrack to the film Harley Davidson and the Marlboro Man. In addition, Martin played lead guitar for Canadian synthpop band Men Without Hats on its 1991 album Sideways and filled in for Southern rock band Lynyrd Skynyrd guitarist Ed King on that band's 1992 tour, as King was injured at the time. Ricky Lee and Doug departed in June 1992 due to creative differences. According to Richard, Ricky Lee's tenure as lead vocalist was \"a bad time\" for the band given his opposition to Richard's opinions, although Richard was still surprised to hear of the brothers' departure, and said, \"I tried everything I could to get them to stay.\" Ricky Lee, meanwhile, said that he \"was a country singer more than anything\" and wanted to eliminate most of the band's hard rock sounds. He and Doug then founded Brother Phelps, which had a more mainstream country sound than The Kentucky Headhunters did. Brother Phelps released two albums for Asylum Records and charted in the country top 40 with \"Let Go\" and \"Were You Really Livin' ,\" which peaked at number 6 and 28 respectively.",
+    "question": "What went on with their departure",
+    "history": "What was the name of the second album What happen with the album Are there any other interesting aspects about this article?",
+    "refs": [
+      "Ricky Lee and Doug departed in June 1992 due to creative differences.",
+      "Ricky Lee and Doug departed in June 1992 due to creative differences.",
+      "Ricky Lee and Doug departed in June 1992 due to creative differences.",
+      "Ricky Lee and Doug departed in June 1992 due to creative differences.",
+      "Ricky Lee and Doug departed in June 1992 due to creative differences."
+    ],
+    "candidates": [
+      {
+        "answer": "electric barnyard",
+        "confidence": 0.8964904718633744,
+        "score": 6.7105817794799805
+      },
+      {
+        "answer": "electric barnyard although album earned gold certification from riaa and second cma award for vocal group of year",
+        "confidence": 0.07667398081551866,
+        "score": 4.251656532287598
+      },
+      {
+        "answer": "electric barnyard although album earned gold certification from riaa and second cma award",
+        "confidence": 0.006186668634633634,
+        "score": 1.7344908714294434
+      },
+      {
+        "answer": "electric barnyard although album earned gold certification",
+        "confidence": 0.0035300111946139326,
+        "score": 1.1733951568603516
+      },
+      {
+        "answer": "electric barnyard although album earned gold certification from riaa",
+        "confidence": 0.0024805993295434377,
+        "score": 0.820594310760498
+      },
+      {
+        "answer": "barnyard",
+        "confidence": 0.001104693204372754,
+        "score": 0.011661767959594727
+      },
+      {
+        "answer": "Unanswerable",
+        "confidence": 0.0010918853547936625,
+        "score": 0.0
+      },
+      {
+        "answer": "gold certification from riaa and second cma award for vocal group of year",
+        "confidence": 0.0009368114134374441,
+        "score": -0.15317916870117188
+      },
+      {
+        "answer": "its singles received little airplay",
+        "confidence": 0.0008748536180393155,
+        "score": -0.221604585647583
+      },
+      {
+        "answer": "1991 band released their second album electric barnyard",
+        "confidence": 0.0008532877044818717,
+        "score": -0.24656438827514648
+      }
+    ],
+    "no_answer": false
+  }
+]
